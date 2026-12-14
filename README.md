@@ -1,11 +1,10 @@
-## EX. NO:2 IMPLEMENTATION OF PLAYFAIR CIPHER
+## NAME: N V MOHANA KRISHNA
+## REG: 21224100039
 
- 
+
+## EX. NO:2 IMPLEMENTATION OF PLAYFAIR CIPHER 
 
 ## AIM:
- 
-
- 
 
 To write a C program to implement the Playfair Substitution technique.
 
